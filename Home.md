@@ -27,7 +27,9 @@
 Welcome to the **Catastrophe Island Wiki**!  
   
 Here you kind find information on the development team, process, and any information on usage and installation!  
-Take a look around!
+Take a look around!  
+
+You can find a **FULL** description of all asepcts of the projects in the project [README.md File](https://github.com/BC-Unity-Project-2022/Unity-Catastrophe-Island-Game-2022/blob/main/README.md).
   
 <p align="right">(<a href="#top">back to top</a>)</p>
 
