@@ -22,7 +22,7 @@
 
 <div id="content"></div>
 
-## Introduction
+# Introduction
 
 Welcome to the **Catastrophe Island Wiki**!  
   
@@ -31,7 +31,7 @@ Take a look around!
   
 <p align="right">(<a href="#top">back to top</a>)</p>
 
-## Meet the Team
+# Meet the Team
 
 [<img src="https://github.com/OneBigUnit.png" width="112" alt="Kieran Lock">](https://github.com/OneBigUnit) &nbsp; 
 [<img src="https://github.com/08aspink.png" width="112" alt="Alice Spink">](https://github.com/08aspink) &nbsp; 
